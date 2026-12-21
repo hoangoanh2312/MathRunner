@@ -1,0 +1,98 @@
+[
+  {
+    "file": "Assets/Editor/MathRunnerV36Checks.cs",
+    "sha256": "680b4a061f2471a66a28543399dad252ede774ced773730d448716596bed0632"
+  },
+  {
+    "file": "Assets/Scripts/Level03RuntimeSetup.cs",
+    "sha256": "e461a7065fd22227271e571f65029f94c0bf4999c6321aaa1c3d978399c066aa"
+  },
+  {
+    "file": "Assets/Scripts/MathRunnerBootstrap.cs",
+    "sha256": "e535f0478eae8313cec009b075d5d7061d3962e846321fd1e0bef20dcadfa6cc"
+  },
+  {
+    "file": "Assets/Scripts/Level01RuntimeSetup.cs",
+    "sha256": "0c348d8f31866027327f02003c5bad7eed2fb86b12c66c81aaa6871fcb877eb9"
+  },
+  {
+    "file": "Assets/Scripts/Map2CheckpointTrigger.cs",
+    "sha256": "f9d2e137d687822991e8441029465a8b83fee13bd7321c00b8632baab80e729d"
+  },
+  {
+    "file": "Assets/Scripts/Hazard.cs",
+    "sha256": "6c9c2267b68ad7ce663367f5149f1c04062753a9a07769fc31406748a38aec6e"
+  },
+  {
+    "file": "Assets/Scripts/Checkpoint.cs",
+    "sha256": "a83ee60360072007b422be2e3374a4c8d71e43986fdcc09fdb0b5895708301be"
+  },
+  {
+    "file": "Assets/Scripts/PlayerController.cs",
+    "sha256": "be147636dfdaa8be535df07f9067b363c843a7e9668e83de23ac0d704a9de943"
+  },
+  {
+    "file": "Assets/Scripts/Map2GuideDialogue.cs",
+    "sha256": "1c6b5815dd006580f06f67ff2913190a48e73f8eeede0977b3f64b2e67b30810"
+  },
+  {
+    "file": "Assets/Scripts/Map3FinalChest.cs",
+    "sha256": "2d229d0eb7efee909bcf9cc4a979ea518c86a1845f7be86f42c1b4af0ac15cfe"
+  },
+  {
+    "file": "Assets/Scripts/PlayerHealth.cs",
+    "sha256": "7d74920d3ea21e4f2dd38ab32a7b312655ef174f040cb1de1851718fa7dc2891"
+  },
+  {
+    "file": "Assets/Scripts/HUDController.cs",
+    "sha256": "edfb1d537030ca56afb2f6aa526c2c36a27d4309618235b8e6722992fc5b9dd3"
+  },
+  {
+    "file": "Assets/Scripts/GameManager.cs",
+    "sha256": "9514a1d7929de1dc8ff9ac0b23d209b053c0d255b562fca305d0ffec2204e179"
+  },
+  {
+    "file": "Assets/Scripts/FinishChest.cs",
+    "sha256": "eebb129ef8916b2d2bc72a6c04e1c3a49769d7d08b553ae0608682bb5aaf2f6c"
+  },
+  {
+    "file": "Assets/Scripts/MathRunnerJourneyStats.cs",
+    "sha256": "b43c494b7fea59fee83edd6cff9b8b0ec169fa565df073eee3672bf5a6bfa39d"
+  },
+  {
+    "file": "Assets/Scripts/Coin.cs",
+    "sha256": "3fb2597bcc82da6591051c5ac342efa26b12b1007e3d094a00f998d66cf5ffa6"
+  },
+  {
+    "file": "Assets/Scripts/Level02RuntimeSetup.cs",
+    "sha256": "fe87475842490c07a2121335f717f539bc2a6b34e8cd00122713eed8cb5e3ff9"
+  },
+  {
+    "file": "Assets/Scripts/Map3GuideDialogue.cs",
+    "sha256": "e2d87aafc7486f68cecb725691882bde8c7f70706271ad22c448db7575296f5e"
+  },
+  {
+    "file": "Assets/Scripts/MathRunnerPlayerProfile.cs",
+    "sha256": "6fcfd8b1f0078e288512b9e60932a81a461b9e4b43914074b981e9fd5399f862"
+  },
+  {
+    "file": "Assets/Scripts/NPCDialogueTrigger.cs",
+    "sha256": "de2ede98cc5e0381d79b43238bede9e51ab0d35f461d2f4e4bfe7b3376c883c6"
+  },
+  {
+    "file": "Assets/Scripts/DizzyEffect.cs",
+    "sha256": "d5206f0b84e3dc320b2f0ef20e1cb914aea9cfffa8fc6809316daa74d504dad4"
+  },
+  {
+    "file": "Assets/Scripts/MainMenuController.cs",
+    "sha256": "b90d3298dd2a01617f78f49ca7f3c250cf02fd94e0e381df23439bf51c735444"
+  },
+  {
+    "file": "Assets/Scripts/QuizManager.cs",
+    "sha256": "5a33bf99c3bc91d829035a4fca413781424c23e09b423820c012d3a7518d690c"
+  },
+  {
+    "file": "Assets/Scripts/Map2FinishChest.cs",
+    "sha256": "f6632df977a5e69a1ae61ebe30179311300a014a1fc7f8fd086d8156e9776edb"
+  }
+]

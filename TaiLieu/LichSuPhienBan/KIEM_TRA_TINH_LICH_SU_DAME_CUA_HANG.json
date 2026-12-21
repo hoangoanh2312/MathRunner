@@ -1,0 +1,9 @@
+{
+  "static_checks_total": 77,
+  "static_checks_passed": 77,
+  "failed": [],
+  "all_passed": true,
+  "unity_playmode": "NOT_RUN",
+  "csharp_compilation": "NOT_RUN",
+  "unity_editor": "NOT_AVAILABLE"
+}

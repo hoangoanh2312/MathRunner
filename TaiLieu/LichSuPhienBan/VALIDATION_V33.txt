@@ -1,0 +1,7 @@
+V33 offline validation
+C# syntax parser: 43 source files passed; not Unity API/type compilation.
+3 generated PNGs decode with alpha. All 6 sprite regions are in bounds and contain nontransparent pixels. Four boss poses are distinct.
+All V32 original files retained. Changed existing files: Assets/Scripts/EnemyHealthBar2D.cs, Assets/Scripts/EnemySlime.cs, Assets/Scripts/Level03RuntimeSetup.cs, Assets/Scripts/Map3CaptainSpirit.cs.
+PlayerController, PlayerSceneVisual and CameraFollow unchanged from V32.
+Static combat review: one guarded damage call during Strike; hit-once set; body contact disabled; warning/recovery/cooldown do not call damage. This is not a runtime damage test.
+Unity Editor/Play Mode unavailable: visuals, movement, attacks, pause, phase 2 and victory still need runtime verification.

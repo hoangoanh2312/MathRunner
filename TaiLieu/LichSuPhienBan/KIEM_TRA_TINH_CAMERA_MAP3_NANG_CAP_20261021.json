@@ -1,0 +1,25 @@
+{
+  "scripts_scanned": 38,
+  "unbalanced_scripts": [],
+  "map3_resource_dependencies": 20,
+  "missing_map3_png": [],
+  "meta_count": 223,
+  "duplicate_guid": [],
+  "meta_missing_guid": [],
+  "missing_cs_meta": [],
+  "features": {
+    "camera_snap": true,
+    "map3_y_tracking": true,
+    "shop_speed": true,
+    "shop_jump": true,
+    "math_boost": true,
+    "fall_glide": true,
+    "boss_hp_120": true,
+    "enemy_health_bar": true,
+    "map3_ambience": true,
+    "new_art_count_5": true,
+    "player_unlit": true
+  },
+  "solid_deck_sections": 15,
+  "errors": []
+}

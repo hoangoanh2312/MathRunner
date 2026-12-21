@@ -1,0 +1,1887 @@
+fileFormatVersion: 2
+guid: 98ee1f8daa5221a4db2fd9e3158e45c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1000000000000000
+    second: PirateIsland_TilesProps_0
+  - first:
+      213: 1000000000000001
+    second: PirateIsland_TilesProps_1
+  - first:
+      213: 1000000000000002
+    second: PirateIsland_TilesProps_2
+  - first:
+      213: 1000000000000003
+    second: PirateIsland_TilesProps_3
+  - first:
+      213: 1000000000000004
+    second: PirateIsland_TilesProps_4
+  - first:
+      213: 1000000000000005
+    second: PirateIsland_TilesProps_5
+  - first:
+      213: 1000000000000006
+    second: PirateIsland_TilesProps_6
+  - first:
+      213: 1000000000000007
+    second: PirateIsland_TilesProps_7
+  - first:
+      213: 1000000000000008
+    second: PirateIsland_TilesProps_8
+  - first:
+      213: 1000000000000009
+    second: PirateIsland_TilesProps_9
+  - first:
+      213: 1000000000000010
+    second: PirateIsland_TilesProps_10
+  - first:
+      213: 1000000000000011
+    second: PirateIsland_TilesProps_11
+  - first:
+      213: 1000000000000012
+    second: PirateIsland_TilesProps_12
+  - first:
+      213: 1000000000000013
+    second: PirateIsland_TilesProps_13
+  - first:
+      213: 1000000000000014
+    second: PirateIsland_TilesProps_14
+  - first:
+      213: 1000000000000015
+    second: PirateIsland_TilesProps_15
+  - first:
+      213: 1000000000000016
+    second: PirateIsland_TilesProps_16
+  - first:
+      213: 1000000000000017
+    second: PirateIsland_TilesProps_17
+  - first:
+      213: 1000000000000018
+    second: PirateIsland_TilesProps_18
+  - first:
+      213: 1000000000000019
+    second: PirateIsland_TilesProps_19
+  - first:
+      213: 1000000000000020
+    second: PirateIsland_TilesProps_20
+  - first:
+      213: 1000000000000021
+    second: PirateIsland_TilesProps_21
+  - first:
+      213: 1000000000000022
+    second: PirateIsland_TilesProps_22
+  - first:
+      213: 1000000000000023
+    second: PirateIsland_TilesProps_23
+  - first:
+      213: 1000000000000024
+    second: PirateIsland_TilesProps_24
+  - first:
+      213: 1000000000000025
+    second: PirateIsland_TilesProps_25
+  - first:
+      213: 1000000000000026
+    second: PirateIsland_TilesProps_26
+  - first:
+      213: 1000000000000027
+    second: PirateIsland_TilesProps_27
+  - first:
+      213: 1000000000000028
+    second: PirateIsland_TilesProps_28
+  - first:
+      213: 1000000000000029
+    second: PirateIsland_TilesProps_29
+  - first:
+      213: 1000000000000030
+    second: PirateIsland_TilesProps_30
+  - first:
+      213: 1000000000000031
+    second: PirateIsland_TilesProps_31
+  - first:
+      213: 1000000000000032
+    second: PirateIsland_TilesProps_32
+  - first:
+      213: 1000000000000033
+    second: PirateIsland_TilesProps_33
+  - first:
+      213: 1000000000000034
+    second: PirateIsland_TilesProps_34
+  - first:
+      213: 1000000000000035
+    second: PirateIsland_TilesProps_35
+  - first:
+      213: 1000000000000036
+    second: PirateIsland_TilesProps_36
+  - first:
+      213: 1000000000000037
+    second: PirateIsland_TilesProps_37
+  - first:
+      213: 1000000000000038
+    second: PirateIsland_TilesProps_38
+  - first:
+      213: 1000000000000039
+    second: PirateIsland_TilesProps_39
+  - first:
+      213: 1000000000000040
+    second: PirateIsland_TilesProps_40
+  - first:
+      213: 1000000000000041
+    second: PirateIsland_TilesProps_41
+  - first:
+      213: 1000000000000042
+    second: PirateIsland_TilesProps_42
+  - first:
+      213: 1000000000000043
+    second: PirateIsland_TilesProps_43
+  - first:
+      213: 1000000000000044
+    second: PirateIsland_TilesProps_44
+  - first:
+      213: 1000000000000045
+    second: PirateIsland_TilesProps_45
+  - first:
+      213: 1000000000000046
+    second: PirateIsland_TilesProps_46
+  - first:
+      213: 1000000000000047
+    second: PirateIsland_TilesProps_47
+  - first:
+      213: 1000000000000048
+    second: PirateIsland_TilesProps_48
+  - first:
+      213: 1000000000000049
+    second: PirateIsland_TilesProps_49
+  - first:
+      213: 1000000000000050
+    second: PirateIsland_TilesProps_50
+  - first:
+      213: 1000000000000051
+    second: PirateIsland_TilesProps_51
+  - first:
+      213: 1000000000000052
+    second: PirateIsland_TilesProps_52
+  - first:
+      213: 1000000000000053
+    second: PirateIsland_TilesProps_53
+  - first:
+      213: 1000000000000054
+    second: PirateIsland_TilesProps_54
+  - first:
+      213: 1000000000000055
+    second: PirateIsland_TilesProps_55
+  - first:
+      213: 1000000000000056
+    second: PirateIsland_TilesProps_56
+  - first:
+      213: 1000000000000057
+    second: PirateIsland_TilesProps_57
+  - first:
+      213: 1000000000000058
+    second: PirateIsland_TilesProps_58
+  - first:
+      213: 1000000000000059
+    second: PirateIsland_TilesProps_59
+  - first:
+      213: 1000000000000060
+    second: PirateIsland_TilesProps_60
+  - first:
+      213: 1000000000000061
+    second: PirateIsland_TilesProps_61
+  - first:
+      213: 1000000000000062
+    second: PirateIsland_TilesProps_62
+  - first:
+      213: 1000000000000063
+    second: PirateIsland_TilesProps_63
+  - first:
+      213: 1000000000000064
+    second: PirateIsland_TilesProps_64
+  - first:
+      213: 1000000000000065
+    second: PirateIsland_TilesProps_65
+  - first:
+      213: 1000000000000066
+    second: PirateIsland_TilesProps_66
+  - first:
+      213: 1000000000000067
+    second: PirateIsland_TilesProps_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 916
+        width: 157
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200be2f029945f739295db094fa90e85
+      internalID: 1000000000000000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_1
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 919
+        width: 146
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1a5364fa7657fc863c3e03c04c1512
+      internalID: 1000000000000001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_2
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 922
+        width: 120
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26fbb94a30c50f8b166d2813303d6dc
+      internalID: 1000000000000002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_3
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 919
+        width: 166
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0c49487d925ca1b894fd4ddc67d71f
+      internalID: 1000000000000003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_4
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 920
+        width: 132
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bcf5a6a663c5539af2f21d6c61986b9
+      internalID: 1000000000000004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_5
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 920
+        width: 136
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a9e4ed2e4151319eab9381ff84e6e3
+      internalID: 1000000000000005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_6
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 920
+        width: 131
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb29ab28ed485454b4eeb3cf175dad1d
+      internalID: 1000000000000006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_7
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 919
+        width: 160
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d25fdb351c5e508b0e3c8dab502b9d
+      internalID: 1000000000000007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_8
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 911
+        width: 150
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb7dabcf5f25bcf8cc490b60953e5f1
+      internalID: 1000000000000008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_9
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 786
+        width: 118
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4256f0326c57c9a61de600d528915e
+      internalID: 1000000000000009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_10
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 786
+        width: 168
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a91b50c921572b9739ff422204f0e9
+      internalID: 1000000000000010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_11
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 786
+        width: 136
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98752e85f85a50348cdd6af2f292599c
+      internalID: 1000000000000011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_12
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 786
+        width: 127
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3c2d6c643d5b4684ae0d910669f6d8
+      internalID: 1000000000000012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 786
+        width: 157
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bb59586ae45b70919dfb285c250a13
+      internalID: 1000000000000013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_14
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 786
+        width: 144
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c5826388845067a2dd34cbb836b176
+      internalID: 1000000000000014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_15
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 786
+        width: 158
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb231623d1785681a090d78b72c5f39e
+      internalID: 1000000000000015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_16
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 789
+        width: 150
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b50bf84e95256d495e093ed390c825e
+      internalID: 1000000000000016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_17
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 786
+        width: 133
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011416ae54f55b4582a7b0d44d91e187
+      internalID: 1000000000000017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_18
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 635
+        width: 94
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3b5a3e40a0551d9f971b7b098f3097
+      internalID: 1000000000000018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_19
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 711
+        width: 33
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84916951dbdb5ecbb8c63987e2094267
+      internalID: 1000000000000019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_20
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 638
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b53ea5d9b8599c9ff18400ecaa1cf4
+      internalID: 1000000000000020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_21
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 645
+        width: 117
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5eeefb109b55e0ba0762bba3ccb87d
+      internalID: 1000000000000021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_22
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 652
+        width: 188
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65355948b8715bbb9afa3e88cf4ada0d
+      internalID: 1000000000000022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_23
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 657
+        width: 42
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cf73fb49c854fab83fffd3eeca2dfd
+      internalID: 1000000000000023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_24
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 652
+        width: 52
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f902d77abbc5319a8a13f70021bf29f
+      internalID: 1000000000000024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_25
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 650
+        width: 179
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3458d77807cd5e118b59d1e22974bf12
+      internalID: 1000000000000025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_26
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 679
+        width: 36
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9617054500539c8deea8d30a89c162
+      internalID: 1000000000000026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_27
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 660
+        width: 138
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e94a15551f5e589756c3ee99c8c001
+      internalID: 1000000000000027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_28
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 660
+        width: 111
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbf6edec0b951198aeaef0cb39e58c6
+      internalID: 1000000000000028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_29
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 641
+        width: 98
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d843d6bf6795025ae6c6eae8f36da16
+      internalID: 1000000000000029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_30
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 418
+        width: 175
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f4e8a02adf5c19a5cb111d38992973
+      internalID: 1000000000000030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_31
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 535
+        width: 152
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d7d39b768a5448b2e6faf4d418e0ad
+      internalID: 1000000000000031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_32
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 428
+        width: 171
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1424d912a47f506fbb796dac56d6dbd6
+      internalID: 1000000000000032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_33
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 431
+        width: 143
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96690664821653f78675287ce0b2b0f6
+      internalID: 1000000000000033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_34
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 531
+        width: 122
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd228d5f68f50cb973515d21f3c5a66
+      internalID: 1000000000000034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_35
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 420
+        width: 163
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52608b80c99f5227986aa966f764d6c8
+      internalID: 1000000000000035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_36
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 569
+        width: 94
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8d387a037b5afeaf616d4e02877bfa
+      internalID: 1000000000000036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_37
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 551
+        width: 108
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d7b7f5d1f6573e92bf1711e398b1ec
+      internalID: 1000000000000037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_38
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 560
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc59076104f5d0fa04f28b043bbb244
+      internalID: 1000000000000038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_39
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 584
+        width: 64
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89833a72fde9576c8ec475b1c5700694
+      internalID: 1000000000000039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_40
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 549
+        width: 124
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985878f8815b58f1836fbdef56f11030
+      internalID: 1000000000000040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_41
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 525
+        width: 60
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7214cb1f8d9051c79b025b414cfd19ae
+      internalID: 1000000000000041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_42
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 527
+        width: 52
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fed436113c5b819b66ef536ff29b2b
+      internalID: 1000000000000042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_43
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 465
+        width: 99
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02d536b359f5bb58700f9009fdd50ca
+      internalID: 1000000000000043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_44
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 412
+        width: 84
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b469043854c5fb5bca5c9d38b307982
+      internalID: 1000000000000044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_45
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 463
+        width: 64
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134bd9ea0bf85de6a5e2d63e7bdb25fa
+      internalID: 1000000000000045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_46
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 478
+        width: 69
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ea50e8444c590db8e433083af24835
+      internalID: 1000000000000046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_47
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 477
+        width: 87
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657ac197508b55a29d693dfb3ae9c0b7
+      internalID: 1000000000000047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_48
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 462
+        width: 117
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586a7bf9358750149d4b7feaae1ebcf3
+      internalID: 1000000000000048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_49
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 475
+        width: 56
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b513c2e5ab5d17980486370a0164a7
+      internalID: 1000000000000049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_50
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 484
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d205e8733e4951e4b6a7efc53704a532
+      internalID: 1000000000000050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_51
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 462
+        width: 61
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0497fcb94f3a5e97bf80c94625bfc021
+      internalID: 1000000000000051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_52
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 439
+        width: 52
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ee6a7fefbd5f9ea80b49dd2b75ee51
+      internalID: 1000000000000052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_53
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 417
+        width: 83
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517a5977fbf5526aaaac8359b0373ab2
+      internalID: 1000000000000053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_54
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 382
+        width: 79
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037fb9b662fa5be08be2e0b97f828873
+      internalID: 1000000000000054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_55
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 398
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1aa852fff1b5f8489703cdb231443e4
+      internalID: 1000000000000055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_56
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 25
+        width: 481
+        height: 441
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b7224e4b50555da100c8dd4894993c
+      internalID: 1000000000000056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_57
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 379
+        width: 69
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23fe21570e685cc2a1ccae99c7c7b3ef
+      internalID: 1000000000000057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_58
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 388
+        width: 68
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c93fe3ec8785b29a95ae6961816bfee
+      internalID: 1000000000000058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_59
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 395
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b5ac7e147853e8822b9608bfb43c43
+      internalID: 1000000000000059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_60
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 301
+        width: 174
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c873b161005f5ab696dfb6d4e4d96906
+      internalID: 1000000000000060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_61
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 367
+        width: 92
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753ae53ff1fd51fe944c533c76642fa0
+      internalID: 1000000000000061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_62
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 25
+        width: 445
+        height: 404
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3234428d0951541aafec91010c749b1a
+      internalID: 1000000000000062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_63
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 325
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adecb360d3ef5a2b90a5171fe2ca02e3
+      internalID: 1000000000000063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_64
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 346
+        width: 87
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5a7c1d6d21522eb9e64e2dc736558b
+      internalID: 1000000000000064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_65
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 352
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92511edf414e5d40aa467d338553da43
+      internalID: 1000000000000065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_66
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 327
+        width: 72
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f17cb5ec78b54d2bd98ddd3b2f4fa20
+      internalID: 1000000000000066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateIsland_TilesProps_67
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 25
+        width: 474
+        height: 372
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4d8db50214566b8feb69f7ac8e98b5
+      internalID: 1000000000000067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PirateIsland_TilesProps_0: 1000000000000000
+      PirateIsland_TilesProps_1: 1000000000000001
+      PirateIsland_TilesProps_2: 1000000000000002
+      PirateIsland_TilesProps_3: 1000000000000003
+      PirateIsland_TilesProps_4: 1000000000000004
+      PirateIsland_TilesProps_5: 1000000000000005
+      PirateIsland_TilesProps_6: 1000000000000006
+      PirateIsland_TilesProps_7: 1000000000000007
+      PirateIsland_TilesProps_8: 1000000000000008
+      PirateIsland_TilesProps_9: 1000000000000009
+      PirateIsland_TilesProps_10: 1000000000000010
+      PirateIsland_TilesProps_11: 1000000000000011
+      PirateIsland_TilesProps_12: 1000000000000012
+      PirateIsland_TilesProps_13: 1000000000000013
+      PirateIsland_TilesProps_14: 1000000000000014
+      PirateIsland_TilesProps_15: 1000000000000015
+      PirateIsland_TilesProps_16: 1000000000000016
+      PirateIsland_TilesProps_17: 1000000000000017
+      PirateIsland_TilesProps_18: 1000000000000018
+      PirateIsland_TilesProps_19: 1000000000000019
+      PirateIsland_TilesProps_20: 1000000000000020
+      PirateIsland_TilesProps_21: 1000000000000021
+      PirateIsland_TilesProps_22: 1000000000000022
+      PirateIsland_TilesProps_23: 1000000000000023
+      PirateIsland_TilesProps_24: 1000000000000024
+      PirateIsland_TilesProps_25: 1000000000000025
+      PirateIsland_TilesProps_26: 1000000000000026
+      PirateIsland_TilesProps_27: 1000000000000027
+      PirateIsland_TilesProps_28: 1000000000000028
+      PirateIsland_TilesProps_29: 1000000000000029
+      PirateIsland_TilesProps_30: 1000000000000030
+      PirateIsland_TilesProps_31: 1000000000000031
+      PirateIsland_TilesProps_32: 1000000000000032
+      PirateIsland_TilesProps_33: 1000000000000033
+      PirateIsland_TilesProps_34: 1000000000000034
+      PirateIsland_TilesProps_35: 1000000000000035
+      PirateIsland_TilesProps_36: 1000000000000036
+      PirateIsland_TilesProps_37: 1000000000000037
+      PirateIsland_TilesProps_38: 1000000000000038
+      PirateIsland_TilesProps_39: 1000000000000039
+      PirateIsland_TilesProps_40: 1000000000000040
+      PirateIsland_TilesProps_41: 1000000000000041
+      PirateIsland_TilesProps_42: 1000000000000042
+      PirateIsland_TilesProps_43: 1000000000000043
+      PirateIsland_TilesProps_44: 1000000000000044
+      PirateIsland_TilesProps_45: 1000000000000045
+      PirateIsland_TilesProps_46: 1000000000000046
+      PirateIsland_TilesProps_47: 1000000000000047
+      PirateIsland_TilesProps_48: 1000000000000048
+      PirateIsland_TilesProps_49: 1000000000000049
+      PirateIsland_TilesProps_50: 1000000000000050
+      PirateIsland_TilesProps_51: 1000000000000051
+      PirateIsland_TilesProps_52: 1000000000000052
+      PirateIsland_TilesProps_53: 1000000000000053
+      PirateIsland_TilesProps_54: 1000000000000054
+      PirateIsland_TilesProps_55: 1000000000000055
+      PirateIsland_TilesProps_56: 1000000000000056
+      PirateIsland_TilesProps_57: 1000000000000057
+      PirateIsland_TilesProps_58: 1000000000000058
+      PirateIsland_TilesProps_59: 1000000000000059
+      PirateIsland_TilesProps_60: 1000000000000060
+      PirateIsland_TilesProps_61: 1000000000000061
+      PirateIsland_TilesProps_62: 1000000000000062
+      PirateIsland_TilesProps_63: 1000000000000063
+      PirateIsland_TilesProps_64: 1000000000000064
+      PirateIsland_TilesProps_65: 1000000000000065
+      PirateIsland_TilesProps_66: 1000000000000066
+      PirateIsland_TilesProps_67: 1000000000000067
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

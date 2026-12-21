@@ -1,0 +1,4 @@
+New sprites generated with the built-in image generation tool. Original PNG pixels preserved; runtime Sprite.Create regions select each asset/pose.
+GhostDeckhandV33 prompt: transparent chibi spectral pirate deckhand, navy tricorn, red bandanna, cyan eyes, coat and cutlass, left-facing, crisp hand-painted cartoon game art.
+GhostNavigatorV33 prompt: transparent friendly elderly spectral navigator, navy/gold cloak, spectacles, map and amber lantern, right-facing, crisp chibi game art.
+CaptainPosesV33 prompt: transparent 2x2 sheet of the same cyan-bearded armored pirate captain facing left: guard, overhead windup, extended slash, recovery; consistent body scale and boot baseline.

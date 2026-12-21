@@ -1,0 +1,12 @@
+MATHRUNNER V28 - SUA SAT THUONG BOSS VA KHOI TAO NHAN VAT
+
+1. EnemySlime: them ConfigureContactDamage(false) rieng cho boss, giu sat thuong tiep xuc cua quai thuong.
+2. Map3CaptainSpirit: boss co pha bao truoc 0,65 giay, vung chem trong 0,27 giay, hoi phuc 0,45 giay va hoi chieu 1,15 giay.
+3. BossSwing: chi tru tim neu collider cua nguoi choi nam trong pham vi kiem khi ra don. Cham vao than boss khong tru tim. Moi don danh chi gay sat thuong 1 lan cho moi nguoi choi.
+4. Hieu ung kiem mau vang-cam do xuat hien dung luc chem, boss doi mau de bao truoc.
+5. Level01RuntimeSetup: kiem tra lai sprite meo ngay sau khoi tao player; giam rui ro hien thi mat nhan vat khi moi vao.
+6. Tiep tuc giu HUD icon, vang, shop, nang cap, lich su, quiz va 3 map cua V27.
+
+HUONG DAN: Unity Hub > Add Project > thu muc MathRunnerMenuFixed > Assets/Scenes/MainMenu.unity > Play.
+THU NGHIEM: mo Map3, den gan boss nhung dung ngoai pham vi kiem; cham than khong mat tim; khi thay anh chem mau cam, neu dung trong vung chem moi mat tim.
+LUU Y: Kiem tra tinh/noi dung ZIP, chua chay Unity Play Mode trong moi truong nay.

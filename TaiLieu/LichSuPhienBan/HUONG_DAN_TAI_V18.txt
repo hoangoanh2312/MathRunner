@@ -1,0 +1,7 @@
+MATHRUNNER MAP 2 V18 - UNITY PROJECT
+1. Giai nen ZIP vao thu muc rieng.
+2. Unity Hub > Add > Add project from disk.
+3. Chon thu muc MathRunner_DA23TTA_Map2_V18 co Assets/Packages/ProjectSettings.
+4. Mo Assets/Scenes/Level02_PirateCave.unity va nhan Play.
+5. Map 1 o Assets/Scenes/Level01_PirateIsland.unity.
+Chua kiem thu Play Mode tu moi truong nay.

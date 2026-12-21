@@ -1,0 +1,8 @@
+V32 OFFLINE VALIDATION
+C# syntax parsing: 42 files, no syntax errors. Not Unity API/type compilation.
+Cat texture bytes match source PNG exactly (SHA256 dfda589581c112848b44ab518c2d69408d79261a69e3b3bda6bdfb0fed4e527d).
+47 runtime sprite rectangles equal source metadata, within texture, contain nontransparent pixels.
+46 player animation sprite references resolve to supported frames.
+Original files retained; changed original scripts only: Assets/Scripts/CameraFollow.cs, Assets/Scripts/Level03RuntimeSetup.cs, Assets/Scripts/PlayerController.cs.
+Reviewed Map 3 config: target=player, followY=false, fixedY=0, offsetY=0, smoothSpeed=5.
+Unity Editor unavailable: Menu->Map1 rendering, replay and jump/camera Play Mode regression NOT RUN.

@@ -1,0 +1,636 @@
+{
+  "status": "PASS",
+  "source_file": "MathRunner_DA23TTA_Map3_TauMa_Final_FullProject.zip",
+  "passed": 125,
+  "total": 125,
+  "failed": [],
+  "checks": [
+    {
+      "check": "unchanged: Assets/Scenes/Level01_PirateIsland.unity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unchanged: Assets/Scenes/Level02_PirateCave.unity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unchanged: Assets/Scenes/Level03_GhostShip.unity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unchanged: Assets/Scripts/PlayerController.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unchanged: Assets/Scripts/GameManager.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unchanged: Assets/Scripts/MathRunnerBootstrap.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unchanged: Assets/Scripts/QuizTrigger.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unchanged: Assets/Scripts/QuizManager.cs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unchanged: Assets/Art/Characters/Player/PirateCat_SpriteSheet.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "4 build scenes with menu first",
+      "passed": true,
+      "detail": "['Assets/Scenes/MainMenu.unity', 'Assets/Scenes/Level01_PirateIsland.unity', 'Assets/Scenes/Level02_PirateCave.unity', 'Assets/Scenes/Level03_GhostShip.unity']"
+    },
+    {
+      "check": "scene exists MainMenu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "scene exists Level01_PirateIsland",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "scene exists Level02_PirateCave",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "scene exists Level03_GhostShip",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu scene references correct controller GUID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu scene root component",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable MenuPanel.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists MenuPanel.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable IconStart.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists IconStart.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable PirateCatHero.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists PirateCatHero.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable IconExit.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists IconExit.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable HarborBackdrop.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists HarborBackdrop.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable IconSettings.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists IconSettings.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable TreasureGold.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists TreasureGold.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable WoodButton.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists WoodButton.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable IconAwards.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists IconAwards.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable SeaGlow.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists SeaGlow.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable IconGuide.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists IconGuide.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png readable TreasureCrown.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "png meta exists TreasureCrown.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "resource folder meta",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no duplicate GUID across Assets",
+      "passed": true,
+      "detail": "{}"
+    },
+    {
+      "check": "menu handler: StartJourney",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: OpenHelp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: OpenSettings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: OpenAchievements",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: OpenExit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: CloseModal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: QuitApplication",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: BuildHelp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: BuildSettings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: BuildAchievements",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: BuildExit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: CreateSlider",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: MakeEventSystem",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: BakeEditableUI",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu handler: BindBakedUI",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu button label: BẮT ĐẦU",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu button label: HƯỚNG DẪN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu button label: CÀI ĐẶT",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu button label: THÀNH TÍCH",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu button label: THOÁT",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu functionality: CanvasScaler.ScaleMode.ScaleWithScreenSize",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu functionality: InputSystemUIInputModule",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu functionality: ColorBlock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu functionality: MainMenuButtonFeedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu functionality: Application.Quit();",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu functionality: UnityEditor.EditorApplication.isPlaying = false",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "menu functionality: SceneManager.LoadScene(scene);",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "guide token A / D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "guide token SPACE / W",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "guide token J / K",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "guide token E / F",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "guide token A / B / C / D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "guide token checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "audio: SetMusicEnabled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "audio: SetSfxEnabled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "audio: SetMusicVolume",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "audio: SetSfxVolume",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "audio: PlayerPrefs.Save",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "audio: ClearTemporaryMute",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "audio: DontDestroyOnLoad",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "achievement: TotalScore",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "achievement: TotalCoins",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "achievement: CorrectAnswers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "achievement: DistinctMapsCompleted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "achievement: CompletedRuns",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "achievement: BestMapScore",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "achievement: PlayerPrefs.Save",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "achievement: RecordCompletedMap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "achievement saved only on finished map registration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HUD pause back to MainMenu",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "brace balance PlayerController.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance QuizTrigger.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance BackgroundFollower.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance NPCDialogueTrigger.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance DizzyEffect.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Checkpoint.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance MainMenuController.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Level01RuntimeSetup.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance MathRunnerAchievementStore.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance EnemySlime.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance QuizManager.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Map2VisualPulse.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Map3CaptainSpirit.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance MainMenuButtonFeedback.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance CameraFollow.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance FinishChest.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Level03RuntimeSetup.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Map3FinalChest.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Map2CheckpointTrigger.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance HUDController.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Map2GuideDialogue.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance AudioManager.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance MathRunnerJourneyStats.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance MathRunnerBootstrap.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance GameManager.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Level02RuntimeSetup.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Level02Entry.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance MathCrystalGlowPulse.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Coin.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance PlayerHealth.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Map2FinishChest.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "brace balance Hazard.cs",
+      "passed": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "check": "no duplicate C# class name",
+      "passed": true,
+      "detail": "{}"
+    }
+  ],
+  "unity_playmode_executed": false,
+  "unity_compiler_executed": false
+}

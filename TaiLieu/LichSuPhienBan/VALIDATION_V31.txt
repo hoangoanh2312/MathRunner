@@ -1,0 +1,6 @@
+V31 static validation
+C# syntax parser: 40 files passed (not Unity type compilation).
+436 sprite IDs across 236 metadata files: globally unique.
+Compared to V28: embedded original asset metadata asset GUIDs, internalIDs and nameFileIdTable mappings preserved in edited metadata.
+Changed: 86 existing files.
+No Unity Editor available; runtime appearance, movement and physics not tested.

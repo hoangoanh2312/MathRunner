@@ -1,0 +1,19 @@
+{
+  "version": "V34",
+  "csharp_files_syntax_parsed": 45,
+  "syntax_errors": [],
+  "shop_atlas": {
+    "size": [
+      1254,
+      1254
+    ],
+    "alpha": true,
+    "cells": 6
+  },
+  "static_contracts": "passed",
+  "map2_surface_insets_verified": true,
+  "unity_compile": "NOT RUN",
+  "unity_play_mode": "NOT RUN",
+  "editor_generator_5511_cases": "PROVIDED, NOT RUN",
+  "notes": "Static parsing is not Unity compilation or gameplay testing."
+}

@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "main_menu_enabled_camera": true,
+    "main_menu_audio_listener": true,
+    "name_is_required_to_start": true,
+    "name_input_is_real_ui": true,
+    "history_name_saved": true,
+    "history_filter_and_legacy": true,
+    "history_cap_increased": true,
+    "healthbar_normalized_ppu": true,
+    "player_visual_reset": true,
+    "map1_duplicate_npcs_disabled": true,
+    "map3_uniqueness": true,
+    "hud_shop_and_timer_separated": true,
+    "upgrade_preserved": true,
+    "ghostship_png_and_meta_complete": true,
+    "no_missing_sprite_resources": true,
+    "map3_route_has_15_platforms": true,
+    "balanced_csharp_files": true,
+    "unique_asset_guids": true,
+    "scene_scripts_present": true
+  },
+  "passed": 19,
+  "total": 19,
+  "failed": [],
+  "limitations": "No Unity Editor/Play Mode available. No claim of runtime integration verification."
+}

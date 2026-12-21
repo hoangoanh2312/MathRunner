@@ -1,0 +1,20 @@
+MAP 2 V16 - NANG CAP MY THUAT RIENG CHO MAP 2
+
+Noi dung da thay doi:
+1. Them background hang dong kho bau moi cho Map 2.
+2. Thay platform da va cau go Map 2 bang bo sprite moi.
+3. Thay duoc/lua Map 2 bang sprite moi.
+4. Thay 3 tru toan bang bo altar pha le moi.
+5. Thay bang dau hoi (?) hai ben moi tru toan bang sprite moi.
+6. Thay 3 bien THU THACH 1/2/3 bang bo bien moi.
+7. Them NPC huong dan moi o dau map: THUYEN TRUONG RAU TRANG.
+8. Gameplay route, coin, slime, checkpoint, trap, chest giu theo ban V15 da on dinh.
+
+File sua chinh:
+- Assets/Scripts/Level02RuntimeSetup.cs
+- Assets/Resources/MathRunnerMap2/Map2_*.png
+
+Luu y:
+- Cac PNG moi khong can keo tay vao scene. Scene se tai bang Resources o runtime.
+- Khi mo project bang Unity, editor se tu dong import cac PNG moi va tao .meta neu can.
+- Nen chay Play Mode scene Level02_PirateCave de canh lai vi tri neu ban muon tinh chinh them.

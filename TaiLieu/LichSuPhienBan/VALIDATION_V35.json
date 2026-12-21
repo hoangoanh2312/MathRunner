@@ -1,0 +1,19 @@
+{
+  "version": "V35",
+  "csharp_syntax_files": 48,
+  "syntax_errors": [],
+  "static_checks": [
+    "4-answer UI and 10-second real-time guard",
+    "account-scoped wallet, upgrades and achievements",
+    "scene-owned shop graphics",
+    "NPC portrait and Enter action",
+    "knockback preservation and enemy attack response",
+    "20-coin route integration and dynamic chest goal",
+    "one gold grant per coin",
+    "pause and quiz rectangle spacing",
+    "required UI resources and alpha"
+  ],
+  "unity_compile": "NOT RUN",
+  "unity_play_mode": "NOT RUN",
+  "editor_account_and_quiz_checks": "INCLUDED, NOT RUN"
+}

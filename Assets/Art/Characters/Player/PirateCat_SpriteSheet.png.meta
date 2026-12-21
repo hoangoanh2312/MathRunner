@@ -1,0 +1,1341 @@
+fileFormatVersion: 2
+guid: 3333ffc1e5d87944aa0dbf1136be8991
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1000000000000000
+    second: PirateCat_SpriteSheet_0
+  - first:
+      213: 1000000000000001
+    second: PirateCat_SpriteSheet_1
+  - first:
+      213: 1000000000000002
+    second: PirateCat_SpriteSheet_2
+  - first:
+      213: 1000000000000003
+    second: PirateCat_SpriteSheet_3
+  - first:
+      213: 1000000000000004
+    second: PirateCat_SpriteSheet_4
+  - first:
+      213: 1000000000000005
+    second: PirateCat_SpriteSheet_5
+  - first:
+      213: 1000000000000006
+    second: PirateCat_SpriteSheet_6
+  - first:
+      213: 1000000000000007
+    second: PirateCat_SpriteSheet_7
+  - first:
+      213: 1000000000000008
+    second: PirateCat_SpriteSheet_8
+  - first:
+      213: 1000000000000009
+    second: PirateCat_SpriteSheet_9
+  - first:
+      213: 1000000000000010
+    second: PirateCat_SpriteSheet_10
+  - first:
+      213: 1000000000000011
+    second: PirateCat_SpriteSheet_11
+  - first:
+      213: 1000000000000012
+    second: PirateCat_SpriteSheet_12
+  - first:
+      213: 1000000000000013
+    second: PirateCat_SpriteSheet_13
+  - first:
+      213: 1000000000000014
+    second: PirateCat_SpriteSheet_14
+  - first:
+      213: 1000000000000015
+    second: PirateCat_SpriteSheet_15
+  - first:
+      213: 1000000000000016
+    second: PirateCat_SpriteSheet_16
+  - first:
+      213: 1000000000000017
+    second: PirateCat_SpriteSheet_17
+  - first:
+      213: 1000000000000018
+    second: PirateCat_SpriteSheet_18
+  - first:
+      213: 1000000000000019
+    second: PirateCat_SpriteSheet_19
+  - first:
+      213: 1000000000000020
+    second: PirateCat_SpriteSheet_20
+  - first:
+      213: 1000000000000021
+    second: PirateCat_SpriteSheet_21
+  - first:
+      213: 1000000000000022
+    second: PirateCat_SpriteSheet_22
+  - first:
+      213: 1000000000000023
+    second: PirateCat_SpriteSheet_23
+  - first:
+      213: 1000000000000024
+    second: PirateCat_SpriteSheet_24
+  - first:
+      213: 1000000000000025
+    second: PirateCat_SpriteSheet_25
+  - first:
+      213: 1000000000000026
+    second: PirateCat_SpriteSheet_26
+  - first:
+      213: 1000000000000027
+    second: PirateCat_SpriteSheet_27
+  - first:
+      213: 1000000000000028
+    second: PirateCat_SpriteSheet_28
+  - first:
+      213: 1000000000000029
+    second: PirateCat_SpriteSheet_29
+  - first:
+      213: 1000000000000030
+    second: PirateCat_SpriteSheet_30
+  - first:
+      213: 1000000000000031
+    second: PirateCat_SpriteSheet_31
+  - first:
+      213: 1000000000000032
+    second: PirateCat_SpriteSheet_32
+  - first:
+      213: 1000000000000033
+    second: PirateCat_SpriteSheet_33
+  - first:
+      213: 1000000000000034
+    second: PirateCat_SpriteSheet_34
+  - first:
+      213: 1000000000000035
+    second: PirateCat_SpriteSheet_35
+  - first:
+      213: 1000000000000036
+    second: PirateCat_SpriteSheet_36
+  - first:
+      213: 1000000000000037
+    second: PirateCat_SpriteSheet_37
+  - first:
+      213: 1000000000000038
+    second: PirateCat_SpriteSheet_38
+  - first:
+      213: 1000000000000039
+    second: PirateCat_SpriteSheet_39
+  - first:
+      213: 1000000000000040
+    second: PirateCat_SpriteSheet_40
+  - first:
+      213: 1000000000000041
+    second: PirateCat_SpriteSheet_41
+  - first:
+      213: 1000000000000042
+    second: PirateCat_SpriteSheet_42
+  - first:
+      213: 1000000000000043
+    second: PirateCat_SpriteSheet_43
+  - first:
+      213: 1000000000000044
+    second: PirateCat_SpriteSheet_44
+  - first:
+      213: 1000000000000045
+    second: PirateCat_SpriteSheet_45
+  - first:
+      213: 1000000000000046
+    second: PirateCat_SpriteSheet_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 899
+        width: 168
+        height: 171
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03445ffe40d5b2ab3edcbd0a6ea1b66
+      internalID: 1000000000000000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 899
+        width: 148
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5433a8b7cd5357ae82b9f993d14bfbd1
+      internalID: 1000000000000001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 898
+        width: 149
+        height: 174
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e28f6e7f4156d990e4a3cb899fd095
+      internalID: 1000000000000002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 898
+        width: 139
+        height: 173
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432c528e3e4456ea85863bd012431772
+      internalID: 1000000000000003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 721
+        width: 145
+        height: 161
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31631d8603c59a1b65865f499098a4a
+      internalID: 1000000000000004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 721
+        width: 135
+        height: 161
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d076ea3e8324542fb348dd39c9cd2ed9
+      internalID: 1000000000000005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 721
+        width: 135
+        height: 159
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cd37a2e14255209b0700494165afc5
+      internalID: 1000000000000006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 721
+        width: 135
+        height: 161
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87065b36f52514e8b2cdf0c647108b0
+      internalID: 1000000000000007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 721
+        width: 142
+        height: 161
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c31505be545303b01f79914e299344
+      internalID: 1000000000000008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 559
+        width: 126
+        height: 158
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7001ff413b24515f96da9f2cc2ccaf81
+      internalID: 1000000000000009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 561
+        width: 126
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c307ba42f90258fc86be86a620879f2e
+      internalID: 1000000000000010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 559
+        width: 125
+        height: 162
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5848128e6775f79b7bb0231693710a5
+      internalID: 1000000000000011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 561
+        width: 122
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20e49fbd8935487a4d63c0b6bb73b05
+      internalID: 1000000000000012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 561
+        width: 126
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c62bd0b066f5712aaebc55b4608ee84
+      internalID: 1000000000000013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 388
+        width: 132
+        height: 163
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d90945f0d045f60b225171a378682c3
+      internalID: 1000000000000014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 392
+        width: 123
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3541449f31a058ab80cd5273645ce792
+      internalID: 1000000000000015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 389
+        width: 140
+        height: 161
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83201369b9c510c9721b8d045af10e7
+      internalID: 1000000000000016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 389
+        width: 140
+        height: 163
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6018a3d52865f6db92825ae35159909
+      internalID: 1000000000000017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 388
+        width: 140
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe87951f06d5741876e8f1215c26eac
+      internalID: 1000000000000018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 202
+        width: 162
+        height: 156
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6f030446e857a6a0b386183d30e88c
+      internalID: 1000000000000019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 196
+        width: 148
+        height: 155
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04081b472135c58953b82b7707d4edd
+      internalID: 1000000000000020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 202
+        width: 166
+        height: 161
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c5e2b3584a56f98ca2d1bdec74854c
+      internalID: 1000000000000021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 196
+        width: 160
+        height: 161
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9d7ca67ba8542aa0084e2dda6b7cc6
+      internalID: 1000000000000022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 32
+        width: 132
+        height: 162
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1df1122d1745564b3b53dfb6aeaf1f5
+      internalID: 1000000000000023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 169
+        height: 164
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b58bb04c6c5cbdb97984b5632ff5fc
+      internalID: 1000000000000024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 30
+        width: 178
+        height: 163
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dd5b1bed7b5992b9e98eb4ee581283
+      internalID: 1000000000000025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 32
+        width: 165
+        height: 164
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fafc970ec29582b90d0256a54cffe02
+      internalID: 1000000000000026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 809
+        width: 150
+        height: 164
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878ec7332d065810b95c13bfa057903c
+      internalID: 1000000000000027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 806
+        width: 162
+        height: 168
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44b489818925313af6936f4229aea60
+      internalID: 1000000000000028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 806
+        width: 185
+        height: 163
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15f88b001d850adac453f0a6f4a4c00
+      internalID: 1000000000000029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 809
+        width: 142
+        height: 165
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6522e61fc9fb515e8f2edaf712f34b18
+      internalID: 1000000000000030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 610
+        width: 162
+        height: 162
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd7d283b8d15ec1872c1d99aad73e96
+      internalID: 1000000000000031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 604
+        width: 159
+        height: 193
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b731bbd3a9856d5ae210394e9b752e8
+      internalID: 1000000000000032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 599
+        width: 185
+        height: 182
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10e0a170f245c83b5cc60fce6f6f768
+      internalID: 1000000000000033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 611
+        width: 148
+        height: 155
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f649e3ac31665e72b340d98455502b08
+      internalID: 1000000000000034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 437
+        width: 173
+        height: 150
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f72fde3dc85d4b8520cfb02df8668b
+      internalID: 1000000000000035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 436
+        width: 178
+        height: 156
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cb43c334695bed9838f9bf9b40f862
+      internalID: 1000000000000036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 436
+        width: 168
+        height: 154
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208878e4817c55c1a017878f117d1932
+      internalID: 1000000000000037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 437
+        width: 166
+        height: 154
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e91bf97e71562691f0f605c6e6d837
+      internalID: 1000000000000038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 258
+        width: 169
+        height: 165
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75829110a8db5dd9a9f007fd0f11f5e7
+      internalID: 1000000000000039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 255
+        width: 190
+        height: 163
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f77d1f80f845379ba4de03c8863e9aa
+      internalID: 1000000000000040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 251
+        width: 160
+        height: 165
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424432c761e2500fb792727910226591
+      internalID: 1000000000000041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 258
+        width: 167
+        height: 156
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cc2149ca745313b524606bfe6f74ef
+      internalID: 1000000000000042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 27
+        width: 176
+        height: 204
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca88ee65d5950648af9e172963c5cf6
+      internalID: 1000000000000043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 27
+        width: 180
+        height: 201
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e5847d1bc55b769a8a9c114fa4783f
+      internalID: 1000000000000044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 27
+        width: 170
+        height: 197
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ce09f3ad9655ff8187591417e88ce9
+      internalID: 1000000000000045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PirateCat_SpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 32
+        width: 190
+        height: 197
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b30f9963955df0a132b241b4e0b917
+      internalID: 1000000000000046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PirateCat_SpriteSheet_0: 1000000000000000
+      PirateCat_SpriteSheet_1: 1000000000000001
+      PirateCat_SpriteSheet_2: 1000000000000002
+      PirateCat_SpriteSheet_3: 1000000000000003
+      PirateCat_SpriteSheet_4: 1000000000000004
+      PirateCat_SpriteSheet_5: 1000000000000005
+      PirateCat_SpriteSheet_6: 1000000000000006
+      PirateCat_SpriteSheet_7: 1000000000000007
+      PirateCat_SpriteSheet_8: 1000000000000008
+      PirateCat_SpriteSheet_9: 1000000000000009
+      PirateCat_SpriteSheet_10: 1000000000000010
+      PirateCat_SpriteSheet_11: 1000000000000011
+      PirateCat_SpriteSheet_12: 1000000000000012
+      PirateCat_SpriteSheet_13: 1000000000000013
+      PirateCat_SpriteSheet_14: 1000000000000014
+      PirateCat_SpriteSheet_15: 1000000000000015
+      PirateCat_SpriteSheet_16: 1000000000000016
+      PirateCat_SpriteSheet_17: 1000000000000017
+      PirateCat_SpriteSheet_18: 1000000000000018
+      PirateCat_SpriteSheet_19: 1000000000000019
+      PirateCat_SpriteSheet_20: 1000000000000020
+      PirateCat_SpriteSheet_21: 1000000000000021
+      PirateCat_SpriteSheet_22: 1000000000000022
+      PirateCat_SpriteSheet_23: 1000000000000023
+      PirateCat_SpriteSheet_24: 1000000000000024
+      PirateCat_SpriteSheet_25: 1000000000000025
+      PirateCat_SpriteSheet_26: 1000000000000026
+      PirateCat_SpriteSheet_27: 1000000000000027
+      PirateCat_SpriteSheet_28: 1000000000000028
+      PirateCat_SpriteSheet_29: 1000000000000029
+      PirateCat_SpriteSheet_30: 1000000000000030
+      PirateCat_SpriteSheet_31: 1000000000000031
+      PirateCat_SpriteSheet_32: 1000000000000032
+      PirateCat_SpriteSheet_33: 1000000000000033
+      PirateCat_SpriteSheet_34: 1000000000000034
+      PirateCat_SpriteSheet_35: 1000000000000035
+      PirateCat_SpriteSheet_36: 1000000000000036
+      PirateCat_SpriteSheet_37: 1000000000000037
+      PirateCat_SpriteSheet_38: 1000000000000038
+      PirateCat_SpriteSheet_39: 1000000000000039
+      PirateCat_SpriteSheet_40: 1000000000000040
+      PirateCat_SpriteSheet_41: 1000000000000041
+      PirateCat_SpriteSheet_42: 1000000000000042
+      PirateCat_SpriteSheet_43: 1000000000000043
+      PirateCat_SpriteSheet_44: 1000000000000044
+      PirateCat_SpriteSheet_45: 1000000000000045
+      PirateCat_SpriteSheet_46: 1000000000000046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

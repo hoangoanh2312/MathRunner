@@ -1,0 +1,95 @@
+# MAP 2 V18 – STATIC CHECKS
+
+- PASS: Unity project root is valid
+- PASS: Unity editor version is 6000.6.1f1
+- PASS: Build Settings contains Map1
+- PASS: Build Settings contains Map2
+- PASS: Map1 unchanged: Assets/Scenes/Level01_PirateIsland.unity
+- PASS: Map1 unchanged: Assets/Scenes/Level01_PirateIsland.unity.meta
+- PASS: Map1 unchanged: Assets/Scripts/Level01RuntimeSetup.cs
+- PASS: Map1 unchanged: Assets/Scripts/Level01RuntimeSetup.cs.meta
+- PASS: Map1 unchanged: Assets/Prefabs/Characters/Player_PirateCat.prefab
+- PASS: Map1 unchanged: Assets/Animations/Player/Player.controller
+- PASS: Map1 unchanged: ProjectSettings/EditorBuildSettings.asset
+- PASS: Map1 unchanged: ProjectSettings/TagManager.asset
+- PASS: Map1 CanOpenTreasure predicate retained
+- PASS: Map2 requires both coins and math
+- PASS: Map2 Chest uses new predicate
+- PASS: Map2 completion validates same predicate
+- PASS: Treasure lock explanation names missing stations and coins
+- PASS: Quiz no auto launch in Map2
+- PASS: Quiz E/F interaction still present
+- PASS: HUD station hint for Map2 shows E
+- PASS: Quiz1 medium has two- or three-digit operands
+- PASS: Map2 one-time NPC dialogue
+- PASS: Checkpoint fixed ground respawn
+- PASS: Checkpoint visual unique asset
+- PASS: Coin visual unique asset
+- PASS: Slime visual unique asset
+- PASS: Spikes visual unique asset
+- PASS: Chest visual unique asset
+- PASS: No reused torch prefab
+- PASS: Math pillar, new question art and NPC unique resources
+- PASS: Only protagonist prefab intentionally reused
+- PASS: Map2 NPC scaled down
+- PASS: Map2 math pillar scaled down
+- PASS: Unique NPC portrait in Map2
+- PASS: Three math stations
+- PASS: Eight collectibles
+- PASS: 13 platforms
+- PASS: 3 patrols
+- PASS: Two spike sets
+- PASS: One checkpoint
+- PASS: No Map3 transition logic
+- PASS: Win screen replay and Map1 buttons
+- PASS: Map2 assets run unlit to avoid black background
+- PASS: All decor uses no solid collider
+- PASS: Map2GuideDialogue script and meta
+- PASS: Map2VisualPulse script and meta
+- PASS: Map2CheckpointTrigger script and meta
+- PASS: PNG meta exists Map2_AmethystSpikes_V18.png
+- PASS: PNG meta has sprite mode and dimensions Map2_AmethystSpikes_V18.png
+- PASS: PNG meta exists Map2_CaveBackground_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_CaveBackground_V16.png
+- PASS: PNG meta exists Map2_CaveCheckpoint_V18.png
+- PASS: PNG meta has sprite mode and dimensions Map2_CaveCheckpoint_V18.png
+- PASS: PNG meta exists Map2_CaveSlime_V18.png
+- PASS: PNG meta has sprite mode and dimensions Map2_CaveSlime_V18.png
+- PASS: PNG meta exists Map2_ChallengeSign1_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_ChallengeSign1_V16.png
+- PASS: PNG meta exists Map2_ChallengeSign2_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_ChallengeSign2_V16.png
+- PASS: PNG meta exists Map2_ChallengeSign3_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_ChallengeSign3_V16.png
+- PASS: PNG meta exists Map2_MathPillar_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_MathPillar_V16.png
+- PASS: PNG meta exists Map2_NPCGuide_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_NPCGuide_V16.png
+- PASS: PNG meta exists Map2_PirateCoin_V18.png
+- PASS: PNG meta has sprite mode and dimensions Map2_PirateCoin_V18.png
+- PASS: PNG meta exists Map2_PlatformStoneWalk_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_PlatformStoneWalk_V16.png
+- PASS: PNG meta exists Map2_PlatformStone_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_PlatformStone_V16.png
+- PASS: PNG meta exists Map2_PlatformWoodWalk_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_PlatformWoodWalk_V16.png
+- PASS: PNG meta exists Map2_PlatformWood_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_PlatformWood_V16.png
+- PASS: PNG meta exists Map2_QuestionSign_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_QuestionSign_V16.png
+- PASS: PNG meta exists Map2_Torch_V16.png
+- PASS: PNG meta has sprite mode and dimensions Map2_Torch_V16.png
+- PASS: PNG meta exists Map2_TreasureChest_V18.png
+- PASS: PNG meta has sprite mode and dimensions Map2_TreasureChest_V18.png
+- PASS: All map2 PNG GUIDs unique
+- PASS: Balanced C# braces Level02RuntimeSetup.cs
+- PASS: Balanced C# braces GameManager.cs
+- PASS: Balanced C# braces Map2FinishChest.cs
+- PASS: Balanced C# braces QuizTrigger.cs
+- PASS: Balanced C# braces Map2GuideDialogue.cs
+- PASS: Balanced C# braces Map2VisualPulse.cs
+- PASS: Balanced C# braces Map2CheckpointTrigger.cs
+- PASS: Balanced C# braces QuizManager.cs
+- PASS: Balanced C# braces HUDController.cs
+
+These checks are source/configuration-only, not Unity Play Mode or compiled C# tests.

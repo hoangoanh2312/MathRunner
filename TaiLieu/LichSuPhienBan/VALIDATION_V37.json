@@ -1,0 +1,36 @@
+{
+  "version": "V37",
+  "csharp_syntax_files": 50,
+  "syntax_errors": [],
+  "source_animation_frames": {
+    "Idle": [
+      0
+    ],
+    "Run": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "Jump": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "Attack": [
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "static_contract_checks": "passed",
+  "shop_six_row_geometry": "passed",
+  "previous_journal_7_values_supported": true,
+  "unity_compile": "NOT RUN",
+  "unity_edit_mode_checks": "UPDATED, NOT RUN",
+  "unity_play_mode": "NOT RUN"
+}
