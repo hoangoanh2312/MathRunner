@@ -1617,7 +1617,7 @@ public class HUDController : MonoBehaviour
         SetRect(hotbar.GetComponent<RectTransform>(), new Vector2(1f, .5f), new Vector2(1f, .5f), new Vector2(84f, 472f), new Vector2(-50f, 0f));
         GameObject edge = CreatePanel("Edge", hotbar.transform, shopBorder);
         SetRect(edge.GetComponent<RectTransform>(), new Vector2(0f, .5f), new Vector2(0f, .5f), new Vector2(3f, 472f), new Vector2(1.5f, 0f));
-        string[] keys = { "1", "2", "3 / Q", "4", "5", "6" };
+        string[] keys = { "1", "2", "3 / R", "4", "5", "6" };
         for (int i = 0; i < 6; i++)
         {
             int slot = i;

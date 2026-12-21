@@ -59,7 +59,7 @@ Tài liệu của các bản trước (V6 → V44) nằm trong `TaiLieu/LichSuPh
 
 ### Thanh vật phẩm
 6 ô dọc ở **cạnh phải màn hình**, theo thứ tự cửa hàng. Đồ đã có hiện sáng, chưa có hiện mờ.
-- Ô bình máu ghi số bình trong túi.
+- Ô bình máu ghi phím **3 / R** và số bình trong túi. (V48 sửa nhãn cũ "3 / Q": Q là phím chém, không phải phím uống.)
 - Ô Giày Gió đếm ngược thời gian lướt (xanh) hoặc thời gian nạp lại (xám).
 
 ### Thuyền Trưởng Ma (boss Map 3)
@@ -157,7 +157,6 @@ Không đổi luật chơi hay thông số; chỉ bớt việc thừa và bớt 
 - **Chưa kiểm tra:** chưa chạy các bước ở mục 4 trong Unity sau khi thay đổi. Giao diện bảng xếp hạng chưa được xem thực tế; cần kiểm tra vị trí chữ và hình ở độ phân giải 1920×1080.
 
 ## 6. Lỗi còn biết và việc chưa làm
-- **Nhãn phím sai:** ô bình máu trên thanh vật phẩm vẫn ghi phím **"3 / Q"**, trong khi phím uống thực tế là **R / 3** (Q giờ là phím chém).
 - **Hiệu ứng hạt** (tia lửa, vệt gió) vẫn tạo rồi xoá đối tượng liên tục. Có thể dùng pool để tái sử dụng nếu máy yếu bị giật khi lướt gió.
 - **Tính năng chưa làm:**
   - Mật khẩu cho hồ sơ người chơi.
